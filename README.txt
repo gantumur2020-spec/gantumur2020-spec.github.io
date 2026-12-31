@@ -18,6 +18,16 @@ Repository: gantumur2020-spec/gantumur2020-spec.github.io (main салбарын
   Магистр   I.EEA737  (удахгүй) https://gantumur2020-spec.github.io/IEEA737/
   Магистр   I.EEA738  (удахгүй) https://gantumur2020-spec.github.io/IEEA738/
   Магистр   I.EEA739  (удахгүй) https://gantumur2020-spec.github.io/IEEA739/
+  Доктор    I.EEA801  https://gantumur2020-spec.github.io/IEEA801/
+  Доктор    I.EEA802  https://gantumur2020-spec.github.io/IEEA802/
+  Доктор    I.EEA805  https://gantumur2020-spec.github.io/IEEA805/
+  Доктор    I.EEA806  https://gantumur2020-spec.github.io/IEEA806/
+  Доктор    I.EEA808  https://gantumur2020-spec.github.io/IEEA808/
+  Доктор    I.EEA809  https://gantumur2020-spec.github.io/IEEA809/
+  Доктор    I.EEA810  https://gantumur2020-spec.github.io/IEEA810/
+  Доктор    I.EEA815  https://gantumur2020-spec.github.io/IEEA815/
+  Доктор    I.EEA817  https://gantumur2020-spec.github.io/IEEA817/
+  Доктор    I.EEA819  https://gantumur2020-spec.github.io/IEEA819/
 Шинэ хичээл нэмэхдээ index.html доторх "const C=[...]" жагсаалтад нэг мөр нэмнэ (lvl: bak/mag/doc).
 Удахгүй гэсэн хичээл бэлэн болмогц index.html доторх тухайн мөрөөс (жишээ нь eea734) "soon": true-г устгаж, "lec"-д 12 лекцийн нэрийг бичнэ.
 Хаяг (url) нь репогийн нэртэй таарах ёстой: репог өөр нэрээр үүсгэвэл тухайн мөрийн "url"-ыг засна.
